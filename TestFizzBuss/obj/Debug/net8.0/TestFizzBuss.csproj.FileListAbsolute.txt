@@ -1,0 +1,14 @@
+C:\Workspace\cSharProjects\TestFizzBuss\bin\Debug\net8.0\TestFizzBuss.exe
+C:\Workspace\cSharProjects\TestFizzBuss\bin\Debug\net8.0\TestFizzBuss.deps.json
+C:\Workspace\cSharProjects\TestFizzBuss\bin\Debug\net8.0\TestFizzBuss.runtimeconfig.json
+C:\Workspace\cSharProjects\TestFizzBuss\bin\Debug\net8.0\TestFizzBuss.dll
+C:\Workspace\cSharProjects\TestFizzBuss\bin\Debug\net8.0\TestFizzBuss.pdb
+C:\Workspace\cSharProjects\TestFizzBuss\obj\Debug\net8.0\TestFizzBuss.GeneratedMSBuildEditorConfig.editorconfig
+C:\Workspace\cSharProjects\TestFizzBuss\obj\Debug\net8.0\TestFizzBuss.AssemblyInfoInputs.cache
+C:\Workspace\cSharProjects\TestFizzBuss\obj\Debug\net8.0\TestFizzBuss.AssemblyInfo.cs
+C:\Workspace\cSharProjects\TestFizzBuss\obj\Debug\net8.0\TestFizzBuss.csproj.CoreCompileInputs.cache
+C:\Workspace\cSharProjects\TestFizzBuss\obj\Debug\net8.0\TestFizzBuss.dll
+C:\Workspace\cSharProjects\TestFizzBuss\obj\Debug\net8.0\refint\TestFizzBuss.dll
+C:\Workspace\cSharProjects\TestFizzBuss\obj\Debug\net8.0\TestFizzBuss.pdb
+C:\Workspace\cSharProjects\TestFizzBuss\obj\Debug\net8.0\TestFizzBuss.genruntimeconfig.cache
+C:\Workspace\cSharProjects\TestFizzBuss\obj\Debug\net8.0\ref\TestFizzBuss.dll
